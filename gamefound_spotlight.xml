@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Gamefound Spotlight (unofficial)</title>
+    <link>https://gamefound.com/api/platformEvents/getSpotlightPlatformEvents?eventCount=15&amp;olderThanEventId=&amp;excludeDemotedProjects=true</link>
+    <description>RSS feed generated from Gamefound Spotlight API</description>
+    <lastBuildDate>Fri, 01 Jan 2027 18:00:00 +0000</lastBuildDate>
+    <ttl>15</ttl>
+    <item>
+      <title>[Campaign start] [Solo Game of the Month] Inventory Cleanout!</title>
+      <link>https://gamefound.com:443/en/projects/gabe-barrett/solo-game-of-the-month-inventory-cleanout</link>
+      <guid isPermaLink="false">74563</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+      <description>Campaign start</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13819/a6a71be3-69cc-40d1-8312-7683bd2d9bc1.png" type="image/png" />
+    </item>
+    <item>
+      <title>[New project] CRUMBLE COMBAT</title>
+      <link>https://gamefound.com:443/en/projects/023games/crumble-combat</link>
+      <guid isPermaLink="false">74562</guid>
+      <pubDate>Thu, 31 Dec 2026 23:00:11 +0000</pubDate>
+      <description>New project</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13665/23afb7be-58ca-46af-b245-cd2e1e28ccf8.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>[24 hours left] True Wind: The Sailing Sim Where the Boat Is Computed</title>
+      <link>https://gamefound.com:443/en/projects/hclivess/true-wind-the-sailing-sim-where-the-boat-is-computed</link>
+      <guid isPermaLink="false">74561</guid>
+      <pubDate>Thu, 31 Dec 2026 16:00:02 +0000</pubDate>
+      <description>24 hours left</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13474/257a9f53-cfa9-47f6-ae69-05d1a2d2551e.png" type="image/png" />
+    </item>
+    <item>
+      <title>[Launch date] Amrtaka -The Battle For Immortality has a starting date.</title>
+      <link>https://gamefound.com:443/en/projects/undertreegames-llc/amrtaka-the-battle-for-immortality</link>
+      <guid isPermaLink="false">74560</guid>
+      <pubDate>Thu, 31 Dec 2026 14:17:51 +0000</pubDate>
+      <description>Launch date</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/3239/45bc827e-179a-42f6-8ce2-196e2b958d17.png" type="image/png" />
+    </item>
+    <item>
+      <title>[Launch date] [Solo Game of the Month] Inventory Cleanout! has a starting date.</title>
+      <link>https://gamefound.com:443/en/projects/gabe-barrett/solo-game-of-the-month-inventory-cleanout</link>
+      <guid isPermaLink="false">74559</guid>
+      <pubDate>Thu, 31 Dec 2026 12:18:21 +0000</pubDate>
+      <description>Launch date</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13819/a6a71be3-69cc-40d1-8312-7683bd2d9bc1.png" type="image/png" />
+    </item>
+    <item>
+      <title>[24 hours left] KINGDOMS TCG | EXPANDED DOMAIN</title>
+      <link>https://gamefound.com:443/en/projects/besi/kingdoms-tcg--the-expansion</link>
+      <guid isPermaLink="false">74558</guid>
+      <pubDate>Thu, 31 Dec 2026 03:30:01 +0000</pubDate>
+      <description>24 hours left</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13041/2fe701ac-947e-4db7-b327-36f57a39176b.png" type="image/png" />
+    </item>
+    <item>
+      <title>[24 hours left] Low Orbit Online</title>
+      <link>https://gamefound.com:443/en/projects/aluzinov/low-orbit-online</link>
+      <guid isPermaLink="false">74557</guid>
+      <pubDate>Wed, 30 Dec 2026 22:00:01 +0000</pubDate>
+      <description>24 hours left</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/6372/bfc7923e-e2a3-4407-8853-56261d0c1e95.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>[Launch date] Gamebooks: Lone U-Boat + Sherman + Napoleonic has a starting date.</title>
+      <link>https://gamefound.com:443/en/projects/draco-ideas/lone-gamebooks</link>
+      <guid isPermaLink="false">74556</guid>
+      <pubDate>Wed, 30 Dec 2026 15:12:07 +0000</pubDate>
+      <description>Launch date</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13059/33c9c1e9-662a-40d6-8c58-92c766a2b178.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>[New project] Legendy Eanii RPG</title>
+      <link>https://gamefound.com:443/en/projects/zakatek-fantastyki/legendy-eanii-rpg</link>
+      <guid isPermaLink="false">74555</guid>
+      <pubDate>Wed, 30 Dec 2026 10:59:11 +0000</pubDate>
+      <description>New project</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13204/3237ec7e-afda-4d1c-86e5-c25779915639.png" type="image/png" />
+    </item>
+    <item>
+      <title>[Launch date] Nemesis: The Solo &amp; Multiplayer Roleplaying Game has a starting date.</title>
+      <link>https://gamefound.com:443/en/projects/studio-agate/nemesis-ttrpg</link>
+      <guid isPermaLink="false">74554</guid>
+      <pubDate>Wed, 30 Dec 2026 09:34:21 +0000</pubDate>
+      <description>Launch date</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/8499/c870eb18-fae6-471a-a91c-8dd42897f8c4.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>[Launch date] This or Death has a starting date.</title>
+      <link>https://gamefound.com:443/en/projects/thisordeathgame/this-or-death</link>
+      <guid isPermaLink="false">74553</guid>
+      <pubDate>Wed, 30 Dec 2026 09:13:48 +0000</pubDate>
+      <description>Launch date</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13664/659c9ea8-68de-4d8a-99b0-028e39e32617.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>[24 hours left] ORCHESTRA</title>
+      <link>https://gamefound.com:443/en/projects/bgbureau/orchestra</link>
+      <guid isPermaLink="false">74552</guid>
+      <pubDate>Wed, 30 Dec 2026 03:00:01 +0000</pubDate>
+      <description>24 hours left</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/11770/f2092f8c-c75c-40f7-9c47-d4c4e961c3f3.png" type="image/png" />
+    </item>
+    <item>
+      <title>[Campaign is funded] Todai-ji</title>
+      <link>https://gamefound.com:443/en/projects/giochix/today-ji</link>
+      <guid isPermaLink="false">74551</guid>
+      <pubDate>Tue, 29 Dec 2026 16:00:41 +0000</pubDate>
+      <description>Campaign is funded</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/8568/26e33007-d003-4155-b0d2-8c577f2c6e46.jpg" type="image/jpeg" />
+    </item>
+    <item>
+      <title>[Campaign is funded] KINGDOMS TCG | EXPANDED DOMAIN</title>
+      <link>https://gamefound.com:443/en/projects/besi/kingdoms-tcg--the-expansion</link>
+      <guid isPermaLink="false">74550</guid>
+      <pubDate>Tue, 29 Dec 2026 15:56:14 +0000</pubDate>
+      <description>Campaign is funded</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/13041/2fe701ac-947e-4db7-b327-36f57a39176b.png" type="image/png" />
+    </item>
+    <item>
+      <title>[New post · Platform news] Digital Codes Delivery &amp; Custom Text Options</title>
+      <link>https://gamefound.com/blog/post/digital-codes-delivery</link>
+      <guid isPermaLink="false">74549</guid>
+      <pubDate>Tue, 29 Dec 2026 15:51:55 +0000</pubDate>
+      <description>New post · Platform news</description>
+    </item>
+    <item>
+      <title>[Campaign start] Todai-ji</title>
+      <link>https://gamefound.com:443/en/projects/giochix/today-ji</link>
+      <guid isPermaLink="false">74548</guid>
+      <pubDate>Tue, 29 Dec 2026 15:30:00 +0000</pubDate>
+      <description>Campaign start</description>
+      <enclosure url="https://imgcdn.gamefound.com/projectimage/projects/8568/26e33007-d003-4155-b0d2-8c577f2c6e46.jpg" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>
